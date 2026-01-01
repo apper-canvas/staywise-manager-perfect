@@ -1,0 +1,74 @@
+[
+  {
+    "Id": 1,
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@email.com",
+    "phone": "+1-555-0123",
+    "idNumber": "DL123456789",
+    "address": "123 Main Street, New York, NY 10001",
+    "currentRoomId": null
+  },
+  {
+    "Id": 2,
+    "name": "Michael Chen",
+    "email": "michael.chen@email.com",
+    "phone": "+1-555-0234",
+    "idNumber": "DL234567890",
+    "address": "456 Oak Avenue, Los Angeles, CA 90001",
+    "currentRoomId": 2
+  },
+  {
+    "Id": 3,
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@email.com",
+    "phone": "+1-555-0345",
+    "idNumber": "DL345678901",
+    "address": "789 Pine Road, Chicago, IL 60601",
+    "currentRoomId": 6
+  },
+  {
+    "Id": 4,
+    "name": "David Kim",
+    "email": "david.kim@email.com",
+    "phone": "+1-555-0456",
+    "idNumber": "DL456789012",
+    "address": "321 Elm Street, Houston, TX 77001",
+    "currentRoomId": 7
+  },
+  {
+    "Id": 5,
+    "name": "Jessica Martinez",
+    "email": "jessica.martinez@email.com",
+    "phone": "+1-555-0567",
+    "idNumber": "DL567890123",
+    "address": "654 Maple Drive, Phoenix, AZ 85001",
+    "currentRoomId": 11
+  },
+  {
+    "Id": 6,
+    "name": "Robert Taylor",
+    "email": "robert.taylor@email.com",
+    "phone": "+1-555-0678",
+    "idNumber": "DL678901234",
+    "address": "987 Cedar Lane, Philadelphia, PA 19019",
+    "currentRoomId": null
+  },
+  {
+    "Id": 7,
+    "name": "Amanda Wilson",
+    "email": "amanda.wilson@email.com",
+    "phone": "+1-555-0789",
+    "idNumber": "DL789012345",
+    "address": "147 Birch Court, San Antonio, TX 78201",
+    "currentRoomId": null
+  },
+  {
+    "Id": 8,
+    "name": "Christopher Lee",
+    "email": "christopher.lee@email.com",
+    "phone": "+1-555-0890",
+    "idNumber": "DL890123456",
+    "address": "258 Spruce Way, San Diego, CA 92101",
+    "currentRoomId": null
+  }
+]

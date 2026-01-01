@@ -1,0 +1,90 @@
+[
+  {
+    "Id": 1,
+    "guestId": 2,
+    "roomId": 2,
+    "checkInDate": "2024-01-15T14:00:00.000Z",
+    "checkOutDate": "2024-01-18T11:00:00.000Z",
+    "numberOfGuests": 2,
+    "totalAmount": 387,
+    "status": "checked-in",
+    "createdAt": "2024-01-10T10:30:00.000Z"
+  },
+  {
+    "Id": 2,
+    "guestId": 3,
+    "roomId": 6,
+    "checkInDate": "2024-01-16T14:00:00.000Z",
+    "checkOutDate": "2024-01-20T11:00:00.000Z",
+    "numberOfGuests": 2,
+    "totalAmount": 516,
+    "status": "checked-in",
+    "createdAt": "2024-01-12T15:45:00.000Z"
+  },
+  {
+    "Id": 3,
+    "guestId": 4,
+    "roomId": 7,
+    "checkInDate": "2024-01-14T14:00:00.000Z",
+    "checkOutDate": "2024-01-19T11:00:00.000Z",
+    "numberOfGuests": 2,
+    "totalAmount": 845,
+    "status": "checked-in",
+    "createdAt": "2024-01-08T09:20:00.000Z"
+  },
+  {
+    "Id": 4,
+    "guestId": 5,
+    "roomId": 11,
+    "checkInDate": "2024-01-17T14:00:00.000Z",
+    "checkOutDate": "2024-01-21T11:00:00.000Z",
+    "numberOfGuests": 2,
+    "totalAmount": 676,
+    "status": "checked-in",
+    "createdAt": "2024-01-13T11:10:00.000Z"
+  },
+  {
+    "Id": 5,
+    "guestId": 6,
+    "roomId": 1,
+    "checkInDate": "2024-01-19T14:00:00.000Z",
+    "checkOutDate": "2024-01-22T11:00:00.000Z",
+    "numberOfGuests": 1,
+    "totalAmount": 267,
+    "status": "confirmed",
+    "createdAt": "2024-01-14T16:30:00.000Z"
+  },
+  {
+    "Id": 6,
+    "guestId": 7,
+    "roomId": 8,
+    "checkInDate": "2024-01-20T14:00:00.000Z",
+    "checkOutDate": "2024-01-25T11:00:00.000Z",
+    "numberOfGuests": 3,
+    "totalAmount": 1495,
+    "status": "confirmed",
+    "createdAt": "2024-01-15T14:20:00.000Z"
+  },
+  {
+    "Id": 7,
+    "guestId": 1,
+    "roomId": 5,
+    "checkInDate": "2024-01-10T14:00:00.000Z",
+    "checkOutDate": "2024-01-14T11:00:00.000Z",
+    "numberOfGuests": 1,
+    "totalAmount": 356,
+    "status": "completed",
+    "createdAt": "2024-01-05T08:15:00.000Z"
+  },
+  {
+    "Id": 8,
+    "guestId": 8,
+    "roomId": 3,
+    "checkInDate": "2024-01-21T14:00:00.000Z",
+    "checkOutDate": "2024-01-24T11:00:00.000Z",
+    "numberOfGuests": 2,
+    "totalAmount": 387,
+    "status": "confirmed",
+    "createdAt": "2024-01-16T10:45:00.000Z"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 1,
+    "roomNumber": "101",
+    "type": "Standard Single",
+    "floor": 1,
+    "capacity": 1,
+    "status": "available",
+    "pricePerNight": 89,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar"]
+  },
+  {
+    "Id": 2,
+    "roomNumber": "102",
+    "type": "Standard Double",
+    "floor": 1,
+    "capacity": 2,
+    "status": "occupied",
+    "pricePerNight": 129,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker"]
+  },
+  {
+    "Id": 3,
+    "roomNumber": "103",
+    "type": "Standard Double",
+    "floor": 1,
+    "capacity": 2,
+    "status": "available",
+    "pricePerNight": 129,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker"]
+  },
+  {
+    "Id": 4,
+    "roomNumber": "104",
+    "type": "Deluxe Double",
+    "floor": 1,
+    "capacity": 2,
+    "status": "cleaning",
+    "pricePerNight": 169,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker", "Balcony"]
+  },
+  {
+    "Id": 5,
+    "roomNumber": "201",
+    "type": "Standard Single",
+    "floor": 2,
+    "capacity": 1,
+    "status": "available",
+    "pricePerNight": 89,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar"]
+  },
+  {
+    "Id": 6,
+    "roomNumber": "202",
+    "type": "Standard Double",
+    "floor": 2,
+    "capacity": 2,
+    "status": "occupied",
+    "pricePerNight": 129,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker"]
+  },
+  {
+    "Id": 7,
+    "roomNumber": "203",
+    "type": "Deluxe Double",
+    "floor": 2,
+    "capacity": 2,
+    "status": "occupied",
+    "pricePerNight": 169,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker", "Balcony"]
+  },
+  {
+    "Id": 8,
+    "roomNumber": "204",
+    "type": "Suite",
+    "floor": 2,
+    "capacity": 4,
+    "status": "available",
+    "pricePerNight": 299,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker", "Balcony", "Jacuzzi", "Living Room"]
+  },
+  {
+    "Id": 9,
+    "roomNumber": "301",
+    "type": "Standard Single",
+    "floor": 3,
+    "capacity": 1,
+    "status": "maintenance",
+    "pricePerNight": 89,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar"]
+  },
+  {
+    "Id": 10,
+    "roomNumber": "302",
+    "type": "Standard Double",
+    "floor": 3,
+    "capacity": 2,
+    "status": "available",
+    "pricePerNight": 129,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker"]
+  },
+  {
+    "Id": 11,
+    "roomNumber": "303",
+    "type": "Deluxe Double",
+    "floor": 3,
+    "capacity": 2,
+    "status": "occupied",
+    "pricePerNight": 169,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker", "Balcony"]
+  },
+  {
+    "Id": 12,
+    "roomNumber": "304",
+    "type": "Suite",
+    "floor": 3,
+    "capacity": 4,
+    "status": "available",
+    "pricePerNight": 299,
+    "amenities": ["WiFi", "TV", "Air Conditioning", "Mini Bar", "Coffee Maker", "Balcony", "Jacuzzi", "Living Room"]
+  }
+]
